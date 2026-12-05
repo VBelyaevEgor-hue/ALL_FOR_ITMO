@@ -1,0 +1,6 @@
+/home/egor/ALL_FOR_ITMO/ALGOS/algos_lab4/build/CMakeFiles/A.dir
+/home/egor/ALL_FOR_ITMO/ALGOS/algos_lab4/build/CMakeFiles/B.dir
+/home/egor/ALL_FOR_ITMO/ALGOS/algos_lab4/build/CMakeFiles/C.dir
+/home/egor/ALL_FOR_ITMO/ALGOS/algos_lab4/build/CMakeFiles/D.dir
+/home/egor/ALL_FOR_ITMO/ALGOS/algos_lab4/build/CMakeFiles/edit_cache.dir
+/home/egor/ALL_FOR_ITMO/ALGOS/algos_lab4/build/CMakeFiles/rebuild_cache.dir
