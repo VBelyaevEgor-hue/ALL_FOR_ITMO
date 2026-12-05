@@ -7,13 +7,11 @@ int main() {
     std::cin.tie(NULL);
 
     int n;
-    if (!(std::cin >> n)) {
-        return 0;
-    }
+    std::cin >> n;
 
     std::vector<long long> tails;
 
-    for (int i = 0; i < n; ++i) {
+    for (int i = 0; i < n; i++) {
         long long x;
         std::cin >> x;
 
